@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import AppWrapper from "./components/AppWrapper";
 import MouseGlow from "./components/mouseglow";
@@ -49,6 +50,7 @@ export default function RootLayout({ children }) {
           {children}
         </AppWrapper>
         <MouseGlow />
+        <Script defer src="https://stats.parthg.me/script.js" data-website-id="77fb55d8-46d6-4229-900d-3d0aa4a94588" strategy="afterInteractive" />
       </body>
     </html>
   );
